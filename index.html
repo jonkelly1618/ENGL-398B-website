@@ -1,59 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jonathan Kelly | English 398B</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #f7f4ee;
-      color: #1f1f1f;
-      font-family: Georgia, "Times New Roman", serif;
-      text-align: center;
-      padding: 2rem;
-    }
-
-    main {
-      max-width: 800px;
-    }
-
-    h1 {
-      font-size: clamp(2.5rem, 7vw, 4.5rem);
-      font-weight: normal;
-      line-height: 1.1;
-      margin-bottom: 1rem;
-    }
-
-    .rule {
-      width: 80px;
-      height: 2px;
-      background: #8b1e1e;
-      margin: 1.5rem auto;
-    }
-
-    p {
-      font-size: clamp(1.1rem, 3vw, 1.5rem);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #555;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jonathan Kelly | 398B E-Portfolio</title>
+  <meta name="description" content="Jonathan Kelly's 398B e-portfolio: clear, concise writing for real-world readers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Kalam:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Jonathan Kelly</h1>
-    <div class="rule"></div>
-    <p>Website for English 398B</p>
+
+  <header class="site-header">
+    <a class="name" href="#top">Jonathan Kelly</a>
+    <nav aria-label="Sections">
+      <a href="#intro">Intro</a>
+      <a href="#projects">Projects</a>
+      <a href="#artifacts">Artifacts</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: the wordy sentence gets struck out and replaced -->
+    <section class="hero" aria-label="Words are power">
+      <p class="before" aria-hidden="true"><span class="strike">It is important to note that words have the potential capacity to be quite powerful.</span></p>
+      <h1 class="after">Words are power.</h1>
+      <p class="hero-sub">My 398B e-portfolio. Writing for readers who don't have to keep reading.</p>
+    </section>
+
+    <!-- INTRO NARRATIVE -->
+    <section id="intro" class="intro">
+      <h2>From page count to point</h2>
+      <div class="prose">
+        <p>I walked into 398B writing like a math major. Technical papers. Summaries for senior engineers who already knew the subject. And when I came up short on a page count, filler. The first thing this class did was take that away from me.</p>
+        <p>It started with one idea: words are power. The right words get you hired, funded and heard. The wrong ones get skimmed and deleted. Once I saw my writing through a real reader's eyes, a recruiter with thirty seconds or an investor with fifty other pitches, I couldn't unsee it.</p>
+        <p>Design thinking changed how I start. Before I write a word now, I ask who's reading, what they need and what I want them to do. Entrepreneurship raised the stakes. My team didn't just write about a problem. We built a venture to solve one.</p>
+        <p>That venture is BrainFood. More than one in four UMD students report food insecurity, and many never ask for help because of stigma. Our answer: grab-and-go meal carts where every $11 meal funds an identical free one, so no one can tell who paid. Writing our social venture proposal meant turning research, a budget and a logic model into a case a funder could follow in minutes. Then we said it again, shorter, in a press release, and shorter still in a pitch video.</p>
+        <p>Every project pushed the same lesson. Cut the fluff. Lead with the point. Back it with numbers. Sound like a person.</p>
+        <p>This portfolio is the proof. I don't write to fill a page anymore. I write to move a reader.</p>
+      </div>
+    </section>
+
+    <!-- MAIN PROJECTS -->
+    <section id="projects" class="projects">
+      <h2>Main projects</h2>
+
+      <article class="project">
+        <a class="media" href="assets/brainfood-svp.pdf" target="_blank" rel="noopener">
+          <img src="assets/svp-cover.jpg" alt="Cover of the BrainFood social venture proposal" width="935" height="1210" loading="lazy">
+        </a>
+        <div class="text">
+          <p class="note" aria-hidden="true">numbers persuade</p>
+          <h3>BrainFood: Social Venture Proposal</h3>
+          <p>A funder doesn't read 22 pages. They skim for the problem, the plan and the price. So we built our proposal for skimmers: 27% of UMD students food insecure up front, a logic model that traces $16,000 to 9,920 free meals, and a budget where every number has a source. I learned that the most persuasive proposal isn't the longest one. It's the one a busy reader can't argue with.</p>
+          <a class="open" href="assets/brainfood-svp.pdf" target="_blank" rel="noopener">Open the proposal (PDF)</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="media" href="assets/brainfood-press-release.pdf" target="_blank" rel="noopener">
+          <img src="assets/press-release-cover.jpg" alt="The BrainFood press release" width="935" height="1210" loading="lazy">
+        </a>
+        <div class="text">
+          <p class="note" aria-hidden="true">lead with the news</p>
+          <h3>BrainFood Press Release</h3>
+          <p>Reporters decide in one sentence whether a story is worth their time. Our press release puts the whole idea in the headline and lead: free meals, in plain sight, funded by every $11 sale. Then it earns trust with hard numbers, a human quote and a clear timeline, all on one page. Writing it taught me to lead with the news, not the backstory.</p>
+          <a class="open" href="assets/brainfood-press-release.pdf" target="_blank" rel="noopener">Open the press release (PDF)</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="media media-video">
+          <!-- To swap in the final pitch: replace assets/pitch.mp4 with the new file (same name) -->
+          <video controls playsinline preload="metadata" poster="assets/pitch-poster.jpg">
+            <source src="assets/pitch.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="assets/pitch.mp4">Download the pitch</a>.
+          </video>
+        </div>
+        <div class="text">
+          <p class="note" aria-hidden="true">say it out loud</p>
+          <h3>BrainFood Pitch Video</h3>
+          <p>Our pitch video takes a 22-page proposal and says it out loud before a viewer can lose interest. There's no room for a slow intro, so we open on the problem and land on the ask. Speaking it forced me to cut every line that sounded written instead of said. A pitch works when the listener can repeat it after one hearing.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="media" href="assets/polar-bears-writing-guide.pdf" target="_blank" rel="noopener">
+          <img src="assets/writing-guide-cover.jpg" alt="Cover of the Polar Bears writing guide" width="910" height="1287" loading="lazy">
+        </a>
+        <div class="text">
+          <p class="note" aria-hidden="true">practice what you preach</p>
+          <h3>Polar Bears Writing Guide</h3>
+          <p>Our team, the Polar Bears, wrote a guide for students making the jump from academic to real-world writing. We named the five habits that bloat a sentence, from nominalizations to throat-clearing, and fixed each one with before-and-after examples. Writing a guide about concision meant every page had to practice it. Teaching the rules is what finally made them stick for me.</p>
+          <a class="open" href="assets/polar-bears-writing-guide.pdf" target="_blank" rel="noopener">Open the guide (PDF)</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- OTHER ARTIFACTS: titles only. Each links to its own page in artifacts/ -->
+    <section id="artifacts" class="artifacts">
+      <h2>More from the course</h2>
+      <ul class="artifact-list">
+        <li><a href="artifacts/legal-forms-and-funding.html">Legal Forms and Funding for Social Ventures <span>Discussion post</span></a></li>
+        <li><a href="artifacts/elevator-pitch.html">Elevator Pitch: My Original Social Venture Idea <span>Video</span></a></li>
+        <li><a href="artifacts/why-press-releases-matter.html">Why Press Releases Still Matter <span>Discussion post</span></a></li>
+        <li><a href="artifacts/learning-expectations.html">Reflection: My Learning Expectations <span>Reflection</span></a></li>
+        <li><a href="artifacts/unreasonable-entrepreneurs.html">The Unreasonable Social Entrepreneur <span>Discussion post</span></a></li>
+      </ul>
+    </section>
+
   </main>
+
+  <footer class="site-footer">
+    <p>Jonathan Kelly, University of Maryland. Built for 398B, Fall 2026.</p>
+  </footer>
+
 </body>
 </html>
